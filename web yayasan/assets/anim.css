@@ -1,0 +1,88 @@
+@keyframes aUp{from{opacity:0;transform:translateY(34px)}}
+@keyframes aLeft{from{opacity:0;transform:translateX(-40px)}}
+@keyframes aRight{from{opacity:0;transform:translateX(40px)}}
+@keyframes aZoom{from{opacity:0;transform:scale(.92)}}
+@keyframes aFade{from{opacity:0}}
+@keyframes aDrop{from{opacity:0;transform:translateY(-100%)}}
+@keyframes kenburns{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+body{animation:aFade .6s ease both}
+body.leaving{opacity:0;transition:opacity .25s ease}
+header.sticky{animation:aDrop .7s cubic-bezier(.2,.8,.2,1) both;transition:box-shadow .3s ease,background .3s ease}
+header.sticky.scrolled{box-shadow:0 10px 30px rgba(8,60,35,.10)}
+header.sticky .h-\[82px\]{transition:height .3s ease}
+header.sticky.scrolled .h-\[82px\]{height:70px}
+header.sticky img{transition:transform .5s ease}
+header.sticky a:hover>img{transform:rotate(-8deg) scale(1.08)}
+
+.a-pre{opacity:0}
+.a-in{animation:aUp .85s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:var(--d,0ms)}
+.a-in.a-left{animation-name:aLeft}
+.a-in.a-right{animation-name:aRight}
+.a-in.a-zoom{animation-name:aZoom}
+
+#beranda .hero-slide.active img{animation:kenburns 9s ease-out both}
+#beranda .max-w-3xl>*{animation:aUp 1s cubic-bezier(.2,.8,.2,1) both}
+#beranda .max-w-3xl>*:nth-child(1){animation-delay:.25s}
+#beranda .max-w-3xl>*:nth-child(2){animation-delay:.45s}
+#beranda .max-w-3xl>*:nth-child(3){animation-delay:.65s}
+#beranda .max-w-3xl>*:nth-child(4){animation-delay:.85s}
+#beranda .max-w-3xl>:nth-child(1) span:first-child{display:inline-block;transform-origin:left;animation:aLeft 1s .5s both}
+
+article.group,figure.group,.group.shadow-soft{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
+article.group:hover,.group.shadow-soft:hover{transform:translateY(-8px);box-shadow:0 28px 60px rgba(8,60,35,.18)}
+a.border.p-5,div.border.p-5{transition:transform .35s ease,border-color .3s ease,box-shadow .35s ease}
+a.border.p-5:hover,div.border.p-5:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(8,60,35,.10)}
+.grid .rounded-full.bg-cream{transition:transform .5s ease,background .3s ease,color .3s ease}
+.grid>div:hover>.rounded-full.bg-cream,.border:hover .rounded-full.bg-cream{transform:rotate(360deg) scale(1.08);background:#08783d;color:#fff}
+
+a.rounded-full,button.rounded-full,.rounded-full.bg-forest{position:relative;overflow:hidden;isolation:isolate;transition:transform .3s ease,box-shadow .3s ease,background .3s ease,color .3s ease,border-color .3s ease}
+a.rounded-full:hover{transform:translateY(-3px)}
+a.rounded-full:active{transform:translateY(0) scale(.97)}
+a.rounded-full:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-130%);transition:transform .7s ease}
+a.rounded-full:hover:before{transform:translateX(130%)}
+a.rounded-full i,a.rounded-full svg{transition:transform .3s ease}
+a.rounded-full:hover i,a.rounded-full:hover svg{transform:translate(3px,-3px)}
+
+main a.inline-flex:not(.rounded-full) svg,main a.inline-flex:not(.rounded-full) i{transition:transform .3s ease}
+main a.inline-flex:not(.rounded-full):hover svg,main a.inline-flex:not(.rounded-full):hover i{transform:translateX(5px)}
+
+main input:not([type=hidden]),main select,main textarea{transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease}
+main input:focus,main select:focus,main textarea:focus{box-shadow:0 0 0 4px rgba(8,120,61,.12);transform:translateY(-1px)}
+#w_hasil>*{animation:aUp .6s ease both}
+#w_hasil tr{animation:aLeft .5s ease both}
+#w_hasil tr:nth-child(2){animation-delay:.08s}#w_hasil tr:nth-child(3){animation-delay:.16s}#w_hasil tr:nth-child(4){animation-delay:.24s}#w_hasil tr:nth-child(5){animation-delay:.32s}#w_hasil tr:nth-child(6){animation-delay:.40s}
+
+#chips a,#galeriChips button{transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
+#chips a:hover,#galeriChips button:hover{transform:translateY(-3px)}
+#daftarBerita>*,#galeriGrid>*,#paging>*{animation:aZoom .6s cubic-bezier(.2,.8,.2,1) both}
+#paging a{transition:transform .25s ease}
+#paging a:hover{transform:translateY(-4px) scale(1.08)}
+#galeriGrid figure{transition:transform .4s ease,box-shadow .4s ease}
+#galeriGrid figure:hover{transform:scale(1.02);box-shadow:0 20px 45px rgba(0,0,0,.25);z-index:2}
+
+.mobile-menu.open{animation:aFade .3s ease both}
+.mobile-menu.open a{animation:aLeft .4s ease both}
+.mobile-menu.open a:nth-child(2){animation-delay:.04s}.mobile-menu.open a:nth-child(3){animation-delay:.08s}.mobile-menu.open a:nth-child(4){animation-delay:.12s}.mobile-menu.open a:nth-child(5){animation-delay:.16s}.mobile-menu.open a:nth-child(6){animation-delay:.2s}.mobile-menu.open a:nth-child(7){animation-delay:.24s}.mobile-menu.open a:nth-child(8){animation-delay:.28s}.mobile-menu.open a:nth-child(9){animation-delay:.32s}.mobile-menu.open a:nth-child(10){animation-delay:.36s}.mobile-menu.open a:nth-child(11){animation-delay:.4s}.mobile-menu.open a:nth-child(12){animation-delay:.44s}.mobile-menu.open a:nth-child(13){animation-delay:.48s}
+
+#lightbox.flex{animation:aFade .3s ease both}
+#lbImg{animation:aZoom .4s cubic-bezier(.2,.8,.2,1) both}
+
+footer .rounded-full img,footer a>img{transition:transform .5s ease}
+footer a:hover>img{transform:rotate(-8deg) scale(1.08)}
+footer li a{display:inline-block;transition:transform .25s ease,color .25s ease}
+footer li a:hover{transform:translateX(6px)}
+#visi-misi>.absolute{animation:spinSlow 60s linear infinite}
+#visi-misi>.absolute+.absolute{animation-direction:reverse;animation-duration:45s}
+
+#scrollBar{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#08783d,#e5df19);transform:scaleX(0);transform-origin:left;z-index:9999;pointer-events:none}
+#toTop{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:9999px;background:#08783d;color:#fff;border:0;cursor:pointer;z-index:60;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(8,60,35,.35);opacity:0;transform:translateY(20px) scale(.8);pointer-events:none;transition:opacity .35s ease,transform .35s ease,background .3s ease}
+#toTop.show{opacity:1;transform:none;pointer-events:auto;animation:floaty 3s ease-in-out infinite}
+#toTop:hover{background:#056532}
+
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .a-pre{opacity:1}
+}
